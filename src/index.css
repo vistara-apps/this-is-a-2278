@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: 240 5.9% 10%;
+    --accent: 208 91% 42%;
+    --bg: 240 5.9% 95%;
+    --surface: 0 0% 100%;
+    --text-primary: 240 5.9% 10%;
+    --text-secondary: 240 5.9% 30%;
+  }
+  
+  body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .card {
+    background: hsl(var(--surface));
+    border-radius: 12px;
+    box-shadow: 0 2px 4px hsla(0, 0%, 0%, 0.08);
+  }
+  
+  .btn-primary {
+    background: hsl(var(--accent));
+    color: white;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: 600;
+    transition: all 0.2s ease-out;
+  }
+  
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px hsla(208, 91%, 42%, 0.3);
+  }
+  
+  .btn-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+  }
+}
